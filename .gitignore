@@ -1,0 +1,18 @@
+@"
+# Raw & intermediate datasets
+05_Data/
+data/
+*.csv
+*.parquet
+*.zip
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env
+"@ | Out-File -FilePath .gitignore -Encoding utf8
